@@ -51,7 +51,7 @@ Swift Package Manager
 `MKLoRaWANBGSwift` is available through Swift Package Manager. Add the following line to your `Package.swift` dependencies:
 
 ```swift
-.package(url: "https://github.com/MKLoRa/MKLoRa-LW001-BG-PRO-Swift.git", branch: "main")
+.package(url: "https://github.com/MKLoRa/MKLoRa-LW001-BG-Swift.git", branch: "main")
 ```
 
 Or add it via Xcode: File -> Add Package Dependencies... and enter the repository URL.
