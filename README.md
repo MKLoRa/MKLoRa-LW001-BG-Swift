@@ -1,7 +1,6 @@
 # LW001-BG PRO iOS SDK Guide (Swift)
 
 * This package only supports devices based on LW001-BG PRO.
-* It is the Swift version of the Objective-C module `MKLoRaWAN-BG`.
 * Only the SDK layer is documented here. The package also contains a built-in UI layer, which is not required for SDK integration.
 
 ## Contents
